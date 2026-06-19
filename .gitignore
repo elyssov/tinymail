@@ -1,0 +1,24 @@
+# Binaries
+tinymail
+tinymail.exe
+/bin/
+*.exe
+*.out
+
+# Go
+*.test
+*.prof
+vendor/
+
+# Config / secrets — never commit real credentials or DKIM keys
+tinymail.yaml
+*.key
+*.pem
+.env
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
